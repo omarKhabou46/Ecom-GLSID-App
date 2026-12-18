@@ -1,0 +1,93 @@
+
+<div class="login-container d-flex justify-content-center align-items-center min-vh-100">
+
+  <div class="card login-card border-0 shadow-lg">
+
+    <div class="card-body p-5">
+
+      <!-- Header -->
+      <div class="text-center mb-4">
+        <div class="login-icon mb-3">
+          <i class="bi bi-person-circle"></i>
+        </div>
+
+        <h2 class="fw-bold">Welcome Back</h2>
+        <p class="text-muted">Sign in to your account</p>
+      </div>
+
+      <form (ngSubmit)="login()">
+
+        <!-- Username -->
+        <div class="mb-4">
+          <label for="username" class="form-label fw-semibold">
+            Username
+          </label>
+
+          <div class="input-group">
+            <span class="input-group-text">
+              <i class="bi bi-person"></i>
+            </span>
+
+            <input
+              type="text"
+              class="form-control"
+              id="username"
+              name="username"
+              [(ngModel)]="username"
+              placeholder="Enter your username"
+              required>
+          </div>
+        </div>
+
+        <!-- Password -->
+        <div class="mb-4">
+          <label for="password" class="form-label fw-semibold">
+            Password
+          </label>
+
+          <div class="input-group">
+            <span class="input-group-text">
+              <i class="bi bi-lock"></i>
+            </span>
+
+            <input
+              type="password"
+              class="form-control"
+              id="password"
+              name="password"
+              [(ngModel)]="password"
+              placeholder="Enter your password"
+              required>
+          </div>
+        </div>
+
+        <!-- Remember me -->
+        <div class="d-flex justify-content-between align-items-center mb-4">
+          <div class="form-check">
+            <input class="form-check-input" type="checkbox" id="remember">
+            <label class="form-check-label text-muted" for="remember">
+              Remember me
+            </label>
+          </div>
+
+          <a href="#" class="forgot-link">Forgot password?</a>
+        </div>
+
+        <!-- Submit -->
+        <button type="submit" class="btn btn-primary w-100 login-btn">
+          Login
+          <i class="bi bi-arrow-right ms-2"></i>
+        </button>
+
+      </form>
+
+      <div class="text-center mt-4">
+        <small class="text-muted">
+          Secure authentication powered by Keycloak
+        </small>
+      </div>
+
+    </div>
+  </div>
+
+</div>
