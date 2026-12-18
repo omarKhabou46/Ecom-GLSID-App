@@ -3,10 +3,7 @@ package com.enset.inventoryservice.controller;
 import com.enset.inventoryservice.dao.ProductRepo;
 import com.enset.inventoryservice.entities.Product;
 import lombok.RequiredArgsConstructor;
-import org.springframework.web.bind.annotation.GetMapping;
-import org.springframework.web.bind.annotation.PathVariable;
-import org.springframework.web.bind.annotation.RequestMapping;
-import org.springframework.web.bind.annotation.RestController;
+import org.springframework.web.bind.annotation.*;
 
 import java.util.List;
 
